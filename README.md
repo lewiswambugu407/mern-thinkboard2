@@ -1,24 +1,19 @@
 # Thinkboard
 
-[![MongoDB](https://www.mongodb.com/) [![Express.js](https://expressjs.com/) [![React](https://react.dev/) [![Node.js](https://nodejs.org/)
+A lightweight full-stack note-taking web app built with **MongoDB**, **Express.js**, **React**, and **Node.js**.
 
-Thinkboard is a full-stack note-taking web application built with **MongoDB**, **Express.js**, **React**, and **Node.js**. It pairs a responsive React client with a RESTful Express API and Mongoose models to create, read, update, and delete notes.
+## Stack
 
-- **Repository:** [`lewiswambugu407/mern-thinkboard2`](https://github.com/lewiswambugu407/mern-thinkboard2)
-- **Live Demo:** `[Add live URL once deployed]`
+- **Client:** React
+- **Server:** Node.js, Express.js
+- **Database:** MongoDB, Mongoose
 
----
+## Setup
 
-## Key Capabilities
+Clone the repo and install dependencies:
 
-- **Note Lifecycle (CRUD):** Create new notes, inspect saved items, update content in place, and delete entries.
-- **RESTful Backend:** Express routes and controllers handle JSON payloads, status codes, and error responses.
-- **Schema-Backed Persistence:** Mongoose models enforce structure on note documents stored in MongoDB.
-- **Client–Server Separation:** Frontend UI state stays decoupled from backend persistence and routing.
-
----
-
-## System Flow
-
-```text
-[React Frontend] ──(HTTP / JSON)──▶ [Express & Node API] ──(Mongoose)──▶ [MongoDB]
+```bash
+git clone [https://github.com/lewiswambugu407/mern-thinkboard2.git](https://github.com/lewiswambugu407/mern-thinkboard2.git)
+cd mern-thinkboard2
+cd backend && npm install
+cd ../frontend && npm install
