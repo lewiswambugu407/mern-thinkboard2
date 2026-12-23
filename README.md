@@ -1,4 +1,4 @@
-# Thinkboard
+# Thinkboar
 
 A full-stack note-taking web application powered by **MongoDB**, **Express.js**, **React**, and**Node.js**, providing RESTful CRUD endpoints and persistent note storage via Mongoose
 
