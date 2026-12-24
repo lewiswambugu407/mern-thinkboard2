@@ -1,6 +1,6 @@
 # Thinkboard
 
-A full-stack note-taking web application powered by **MongoDB**, **Express.js**, **React**, and**Node.js**, providing RESTful CRUD endpoints and persistent note storage via Mongoose
+A full-stack note-taking web application powered by **MongoDB**, **Express.js**, **React**, and**Node.js**, providing RESTful CRUD endpoints and persistent note storage via Mongoos
 
 - **Repository:** [`lewiswambugu407/mern-thinkboard2`](https://github.com/lewiswambugu407/mern-thinkboard2)
 - **Live Demo:** `[Add live URL here]`
