@@ -12,7 +12,7 @@ A full-stack note-taking web application powered by **MongoDB**, **Express.js**,
 - **Database Layer:** Mongoose schema and model definitions for storing notes in MongoDB.
 - **Frontend UI:** React interface for viewing, adding, editing, and removing notes.
 
-## Local Setup Checklist
+## Local Setup Checklis
 
 - [ ] Clone [`lewiswambugu407/mern-thinkboard2`](https://github.com/lewiswambugu407/mern-thinkboard2):
   ```bash
